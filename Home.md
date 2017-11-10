@@ -5,19 +5,22 @@ Small library for creating CDOC 1.0 files with Elliptic Curve support ("CDOC 1.1
 Usage:
 
 ```java
-// Where to write the output
+// 1. Where to write the output
 File output = File.createTempFile("foobar", null);
-// Which files to encrypt
+
+// 2. Which files to encrypt
 List<File> files = new ArrayList<>();
 files.add(new File("/some/file"));
 files.add(new File("/some/other/file"));
 
-// To whom to encrypt
+// 3. To whom to encrypt
 List<X509Certificate> recipients = new ArrayList<>();
 recipients.add();
 
-// Actually encrypt
+// 4. Encrypt.
 CDOC.encrypt(output, files, recipients);
+
+// 5. output is now an encrypted file
 ```
 
 Supported formats:
