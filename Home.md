@@ -25,5 +25,5 @@ CDOC.encrypt(output, files, recipients);
 
 Supported formats:
 - CDOC 1.0 (AES-128 CBC, RSA recipients only, XML base64 container)
-- CDOC 1.1 (AES-256 GCM, RSA and ECC recipients, XML base64 container)
+- **CDOC 1.1 - default** (AES-256 GCM, RSA and ECC recipients, XML base64 container)
 - CDOC 2.0 (AES-256 GCM, RSA and ECC recipients, ZIP container)
